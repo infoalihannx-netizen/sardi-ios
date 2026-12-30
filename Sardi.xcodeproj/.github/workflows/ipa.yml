@@ -1,0 +1,18 @@
+name: IPA
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Derle (imzasız)
+        run: |
+          xcodebuild build -project Sardi.xcodeproj -scheme Sardi -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/Sardi.app Payload/
+          zip -qry Sardi.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Sardi-ipa
+          path: Sardi.ipa
