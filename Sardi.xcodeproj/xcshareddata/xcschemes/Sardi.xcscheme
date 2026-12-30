@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme version="1.7">
+ <BuildAction><BuildActionEntries><BuildActionEntry buildForArchiving="YES" buildForRunning="YES">
+  <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A00000000000000000000005" BuildableName="Sardi.app" BlueprintName="Sardi" ReferencedContainer="container:Sardi.xcodeproj"/>
+ </BuildActionEntry></BuildActionEntries></BuildAction>
+ <LaunchAction><BuildableProductRunnable><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="A00000000000000000000005" BuildableName="Sardi.app" BlueprintName="Sardi" ReferencedContainer="container:Sardi.xcodeproj"/></BuildableProductRunnable></LaunchAction>
+ <ArchiveAction buildConfiguration="Release"/>
+</Scheme>
